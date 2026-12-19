@@ -1,4 +1,4 @@
-ARG DEBIAN_DIGEST=sha256:65d15c0ac2dd6639a130a05ffaf36b9d60697ef8d07125d79aecaaa9871bc97b
+ARG DEBIAN_DIGEST=sha256:ce37a7687975666b0c8a9df65d81d466f03c8bc7296f4e1d36ecc5e4a592e0e7
 
 # ============================================================
 # Stage 1 — downloader
