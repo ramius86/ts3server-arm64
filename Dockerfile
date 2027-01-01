@@ -11,8 +11,8 @@ FROM arm64v8/debian@${DEBIAN_DIGEST} AS downloader
 # DO NOT edit manually — check-ts-version.yml patches them automatically
 # via `sed` whenever a new release is detected on teamspeak.com/versions/server.json,
 # opening a PR (branch bump/ts3-X.X.X) with the updated values.
-ARG TS_VERSION=3.13.9
-ARG TS_CHECKSUM=35049b080d23b001d32079eff0be1404f2d9784fbc7457887422ec134c095d5a
+ARG TS_VERSION=3.15.0
+ARG TS_CHECKSUM=3a5b79c1b921bdb1c1fcfe31595cb46c06ebdcd6de2e21456bfd648ea283e65c
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
@@ -48,7 +48,7 @@ FROM arm64v8/debian@${DEBIAN_DIGEST}
 
 # Redeclared to make TS_VERSION available in this stage (ARG scope resets after FROM).
 # Value is inherited from the build-arg passed by docker-publish.yml at build time.
-ARG TS_VERSION=3.13.9
+ARG TS_VERSION=3.15.0
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
